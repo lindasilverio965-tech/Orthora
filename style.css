@@ -1,0 +1,28 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f2f4f8;color:#222;text-align:center}
+header{background:#4b61d1;color:white;padding:28px 15px}
+header h1{margin-bottom:8px}
+nav{background:white;padding:12px;box-shadow:0 2px 6px #ccc}
+button{border:0;padding:12px 18px;margin:5px;border-radius:8px;background:#4b61d1;color:white;cursor:pointer;font-size:15px}
+button:hover{opacity:.88}
+button:disabled{opacity:.55;cursor:not-allowed}
+main{max-width:800px;margin:30px auto;padding:15px}
+.game{display:none;background:white;padding:30px;border-radius:15px;box-shadow:0 3px 10px #ccc}
+.game.active{display:block}
+.menu{margin-top:25px}
+.menu button{display:block;width:80%;max-width:350px;margin:12px auto}
+#threeChoices button{display:block;width:85%;max-width:420px;margin:10px auto;background:#333}
+#threeChoices .correct{background:#218838}
+#threeChoices .wrong{background:#dc3545}
+.result{font-weight:bold;min-height:25px;margin:18px}
+#hangWord{font-size:32px;letter-spacing:8px;margin:25px}
+#keyboard{display:flex;flex-wrap:wrap;justify-content:center;max-width:500px;margin:auto}
+#keyboard button{width:45px;height:45px;padding:0}
+#huntGrid{display:grid;grid-template-columns:repeat(5,55px);gap:7px;justify-content:center;margin:25px auto}
+.letter{background:#333;color:white;padding:15px 5px;border-radius:5px;cursor:pointer;font-weight:bold}
+.letter.selected{background:#4b61d1}
+#huntSelected{font-size:20px;letter-spacing:3px;min-height:28px}
+#missingWord{font-size:30px;letter-spacing:5px;margin:25px}
+#missingAnswer{width:80%;max-width:400px;padding:13px;border:2px solid #ccc;border-radius:8px;font-size:17px;text-align:center}
+footer{margin-top:40px;padding:20px;background:#222;color:white}
+@media(max-width:600px){nav button{width:90%}.game{padding:20px 10px}#huntGrid{grid-template-columns:repeat(5,45px)}.letter{padding:12px 3px}}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spelling Master</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>📝 Spelling Master</h1>
+  <p>Practice spelling with four fun games!</p>
+</header>
+
+<nav>
+  <button onclick="showGame('home')">Home</button>
+  <button onclick="showGame('threeWrong')">3 Wrong 1 Right</button>
+  <button onclick="showGame('hangman')">Hangman</button>
+  <button onclick="showGame('wordHunt')">Word Hunt</button>
+  <button onclick="showGame('missing')">Missing Letters</button>
+</nav>
+
+<main>
+  <section id="home" class="game active">
+    <h2>Welcome!</h2>
+    <p>Choose a game and improve your spelling.</p>
+    <div class="menu">
+      <button onclick="showGame('threeWrong')">3 Wrong 1 Right</button>
+      <button onclick="showGame('hangman')">Hangman</button>
+      <button onclick="showGame('wordHunt')">Word Hunt</button>
+      <button onclick="showGame('missing')">Missing Letters</button>
+    </div>
+  </section>
+
+  <section id="threeWrong" class="game">
+    <h2>3 Wrong 1 Right</h2>
+    <p>Choose the correctly spelled word.</p>
+    <p id="threeProgress"></p>
+    <div id="threeChoices"></div>
+    <p id="threeResult" class="result"></p>
+    <button onclick="nextThree()">Next Word</button>
+  </section>
+
+  <section id="hangman" class="game">
+    <h2>Hangman</h2>
+    <p>Guess the letters before you run out of tries.</p>
+    <p id="hangProgress"></p>
+    <div id="hangWord"></div>
+    <p>Wrong guesses: <span id="wrongGuesses">0</span>/6</p>
+    <div id="keyboard"></div>
+    <p id="hangResult" class="result"></p>
+    <button onclick="nextHangman()">Next Word</button>
+  </section>
+
+  <section id="wordHunt" class="game">
+    <h2>Word Hunt</h2>
+    <p>Find the letters of the target word in the correct order.</p>
+    <p id="huntProgress"></p>
+    <h3>Target: <span id="huntTarget"></span></h3>
+    <div id="huntGrid"></div>
+    <p id="huntSelected"></p>
+    <p id="huntResult" class="result"></p>
+    <button onclick="clearHunt()">Clear</button>
+    <button onclick="nextHunt()">Next Word</button>
+  </section>
+
+  <section id="missing" class="game">
+    <h2>Missing Letters</h2>
+    <p>Type the complete word.</p>
+    <p id="missingProgress"></p>
+    <div id="missingWord"></div>
+    <input id="missingAnswer" type="text" autocomplete="off" placeholder="Type the complete word">
+    <br>
+    <button onclick="checkMissing()">Check Answer</button>
+    <p id="missingResult" class="result"></p>
+    <button onclick="nextMissing()">Next Word</button>
+  </section>
+</main>
+
+<footer>Spelling Master • 20 Words</footer>
+<script src="script.js"></script>
+</body>
+</html>
